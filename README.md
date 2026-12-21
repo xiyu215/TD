@@ -1,5 +1,7 @@
 # TD
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 强化学习**时序差分（Temporal Difference, TD）**方法在 3×4 `GridWorld` 网格世界上的完整学习代码集合，覆盖策略评估、On-Policy / Off-Policy SARSA 以及 Q-Learning。
 
 ## 文件说明
